@@ -1,4 +1,4 @@
-TOTAL UNIQUE STREAMS: 359
+TOTAL UNIQUE STREAMS: 357
 
 Turkey: 202
 Azerbaijan: 8
@@ -7,12 +7,12 @@ Kyrgyzstan: 11
 Uzbekistan: 34
 Turkmenistan: 9
 Tatarstan: 8
-Bashkortostan: 9
+Bashkortostan: 8
 Sakha Yakutia: 3
 Tuva: 3
 Khakassia: 2
 Altai Republic: 0
-Karachay Cherkessia: 3
+Karachay Cherkessia: 2
 Kabardino Balkaria: 0
 Dagestan: 2
 Astrakhan: 4
