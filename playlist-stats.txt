@@ -1,4 +1,4 @@
-TOTAL UNIQUE STREAMS: 359
+TOTAL UNIQUE STREAMS: 360
 
 Turkey: 203
 Azerbaijan: 8
@@ -18,5 +18,5 @@ Dagestan: 2
 Astrakhan: 4
 Altai Krai: 2
 Chechnya: 3
-Xinjiang Turkic: 2
+Xinjiang Turkic: 3
 Khorasani Turkish: 1
