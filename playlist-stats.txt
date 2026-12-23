@@ -1,8 +1,8 @@
-TOTAL UNIQUE STREAMS: 311
+TOTAL UNIQUE STREAMS: 295
 
 Turkey: 194
 Azerbaijan: 8
-Kazakhstan: 38
+Kazakhstan: 22
 Kyrgyzstan: 11
 Uzbekistan: 8
 Turkmenistan: 9
